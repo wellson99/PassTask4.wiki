@@ -21,7 +21,7 @@
 * MenuController.cs
 
 ## 3. Fixed bug and issues
-* System.Data
+* System.Data - **Peng**
 * DeploymentController.cs - **Dickson**
 * DiscoveryController.cs - **Peng**
 * UtilityFunctions.cs - **Peng**
