@@ -20,7 +20,7 @@ Missing classes/object in
 * HighScoreController.cs
 * MenuController.cs
 
-3. Fixed bug and issues
+## 3. Fixed bug and issues
 * System.Data
 * DeploymentController.cs
 * DiscoveryController.cs
