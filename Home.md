@@ -5,11 +5,11 @@
 ![](https://user-images.githubusercontent.com/55526183/65663170-999dff80-e068-11e9-9a8e-2d75f113d7a7.jpg)
 
 ## 2. Project bug and issues
-Missing System.Data
-GameController static constructor error in GameController.cs
-Foreach type and identifier error in GameResources.cs
-Missing SwinGame SDK in UtilityFunctions.cs
-Missing classes/object in 
+1. Missing System.Data
+1. GameController static constructor error in GameController.cs
+1. Foreach type and identifier error in GameResources.cs
+1. Missing SwinGame SDK in UtilityFunctions.cs
+1. Missing classes/object in 
 * DeploymentController.cs
 * DiscoveryController.cs
 * UtilityFunctions.cs
