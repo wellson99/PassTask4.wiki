@@ -33,6 +33,6 @@ Missing classes/object in
 * MenuController.cs - **Wilson**
 
 ## 4. Additional Features and Changes
-Change background image
-Change background music
+* Change background image
+* Change background music
 
