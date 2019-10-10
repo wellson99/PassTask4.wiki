@@ -22,7 +22,7 @@ Missing classes/object in
 
 ## 3. Fixed bug and issues
 * System.Data
-* DeploymentController.cs -** Dickson**
+* DeploymentController.cs - **Dickson**
 * DiscoveryController.cs - **Peng**
 * UtilityFunctions.cs - **Peng**
 * GameController.cs - **Dickson**
