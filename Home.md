@@ -22,15 +22,15 @@ Missing classes/object in
 
 ## 3. Fixed bug and issues
 * System.Data
-* DeploymentController.cs -Dickson
-* DiscoveryController.cs - Peng
-* UtilityFunctions.cs -Peng
-* GameController.cs - Dickson
-* EndingGameController.cs - Dickson
-* GameLogic.cs - Peng
-* GameResources.cs - Wilson
-* HighScoreController.cs - Wilson
-* MenuController.cs -Wilson
+* DeploymentController.cs -** Dickson**
+* DiscoveryController.cs - **Peng**
+* UtilityFunctions.cs - **Peng**
+* GameController.cs - **Dickson**
+* EndingGameController.cs - **Dickson**
+* GameLogic.cs - **Peng**
+* GameResources.cs - **Wilson**
+* HighScoreController.cs - **Wilson**
+* MenuController.cs - **Wilson**
 
 ## 4. Additional Features and Changes
 Change background image
