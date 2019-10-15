@@ -63,3 +63,5 @@
 * Change background image
 * Change background music
 * Add back button
+
+## 6. List of functional issues discovered and documented
