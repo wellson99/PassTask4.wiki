@@ -66,4 +66,4 @@
 
 ## 6. List of functional issues discovered and documented
 * Ship updown key cannot press using mouse
-* Does not have easy difficulty
+* Does not have easy difficulty, it is having hard difficulty setting
