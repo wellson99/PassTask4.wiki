@@ -66,4 +66,4 @@
 
 ## 6. List of functional issues discovered and documented
 * Ship updown key cannot press using mouse
-* Selecting a different difficulty level makes no difference to the gameplay.
+* Does not have easy difficulty
